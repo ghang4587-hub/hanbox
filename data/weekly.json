@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T09:23:47.652164+00:00",
+  "generatedAt": "2026-12-07T09:23:16.004741+00:00",
   "source": "YouTube public channel feeds",
   "videos": [
     {
-      "id": "sVPLaH5Fwfo",
-      "t": "My Clan Cast Me Out for a \"Weak\" Dragon. Now We're Back. 🐉 | DramaBox",
+      "id": "xLO30I6v9cc",
+      "t": "I Faked My Death With His Son. 7 Years Later, He Saved Us. 🦁 | DramaBox",
       "c": "DramaBox 官方",
       "market": "overseas",
       "platform": "DramaBox",
-      "d": 962,
+      "d": 670,
       "s": 78,
       "g": [
-        "复仇",
-        "豪门",
-        "亲情"
+        "身份反转",
+        "亲情",
+        "冲突开场"
       ],
-      "h": "Cast out by his Viking clan for hatching a seemingly useless dragon, Hugo refuses to abandon the tiny creature he names Lulu. Ten years later, he retu",
-      "hEn": "Cast out by his Viking clan for hatching a seemingly useless dragon, Hugo refuses to abandon the tiny creature he names Lulu. Ten years later, he retu",
-      "ten": "画面：主角的目标刚出现，眼前的阻碍就立刻打断计划。｜吸睛点：人物要什么、谁在阻止，十秒内交代清楚。",
-      "story": "主角一开场就被卷入一场突发冲突。为了摆脱眼前困境，主角必须马上做出选择，并找出幕后真正的操控者。",
+      "h": "I fought beside Kane, heir to the Lionkin, and believed him when he said he loved me. Then I heard him tell his friends I was only useful in battle. I",
+      "hEn": "I fought beside Kane, heir to the Lionkin, and believed him when he said he loved me. Then I heard him tell his friends I was only useful in battle. I",
+      "ten": "画面：一个胎记、孕检结果或孩子的称呼突然暴露关系。｜吸睛点：认亲信息一出现，心疼和悬念会同时拉满。",
+      "story": "孩子或母亲的身份被人隐瞒，主角因此失去了最重要的家人。她开始追查真相，也逼迫伤害家人的人面对后果。",
       "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
       "m": [
         [
           "00:00",
-          "画面：主角的目标刚出现，眼前的阻碍就立刻打断计划。｜吸睛点：人物要什么、谁在阻止，十秒内交代清楚。"
+          "画面：一个胎记、孕检结果或孩子的称呼突然暴露关系。｜吸睛点：认亲信息一出现，心疼和悬念会同时拉满。"
         ],
         [
           "00:58",
@@ -39,10 +39,10 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 2933,
-      "p": "2026-11-30T02:15:00+00:00",
+      "v": 3191,
+      "p": "2026-12-07T02:15:18+00:00",
       "source": "youtube-atom",
-      "sourceUrl": "https://www.youtube.com/watch?v=sVPLaH5Fwfo",
+      "sourceUrl": "https://www.youtube.com/watch?v=xLO30I6v9cc",
       "focus": true
     },
     {
@@ -758,6 +758,48 @@
       "focus": true
     },
     {
+      "id": "eZDL_vOLC2E",
+      "t": "I Feed the Don's Twins While He Tastes Me 👑 Mafia Power Plays and Bedtime Routines 🍼",
+      "c": "GoodShort 官方",
+      "market": "overseas",
+      "platform": "GoodShort",
+      "d": 0,
+      "s": 83,
+      "g": [
+        "豪门",
+        "亲情",
+        "冲突开场"
+      ],
+      "h": "When Laura rescues two abandoned babies, she has no idea their father is a mafia don. Caught in a brutal family power struggle, he makes her his contr",
+      "hEn": "When Laura rescues two abandoned babies, she has no idea their father is a mafia don. Caught in a brutal family power struggle, he makes her his contr",
+      "ten": "画面：主角刚被看不起，真正掌权的人就走到她身边并公开护住她。｜吸睛点：地位在十秒内翻转，爽点非常直接。",
+      "story": "主角原本被当成普通人或牺牲品，随后却被真正有权势的人选中。隐藏身份曝光后，原先欺负她的人开始后悔。",
+      "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
+      "m": [
+        [
+          "00:00",
+          "画面：主角刚被看不起，真正掌权的人就走到她身边并公开护住她。｜吸睛点：地位在十秒内翻转，爽点非常直接。"
+        ],
+        [
+          "00:58",
+          "冲突升级，隐藏关系或真实目的被揭开。"
+        ],
+        [
+          "01:46",
+          "对立双方被迫正面交锋，情绪开始翻面。"
+        ],
+        [
+          "02:43",
+          "新线索出现，留下下一集悬念。"
+        ]
+      ],
+      "v": 58315,
+      "p": "2026-12-05T11:00:12+00:00",
+      "source": "youtube-atom",
+      "sourceUrl": "https://www.youtube.com/watch?v=eZDL_vOLC2E",
+      "focus": true
+    },
+    {
       "id": "JiuRcQTFsqs",
       "t": "He Left Her Pregnant. Then He Saved Her.👑Dragon King, Your Pregnant Mate Ran Away✨",
       "c": "GoodShort 官方",
@@ -839,7 +881,7 @@
       "p": "2026-09-26T13:00:34+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=LWN6cDk_Iq4",
-      "focus": true
+      "focus": false
     },
     {
       "id": "PUhrYaWypO4",
@@ -968,90 +1010,6 @@
       "platform": "GoodShort"
     },
     {
-      "id": "fuM-slY--64",
-      "t": "I Married the Man His Ex Couldn't Appreciate💍Top Gear Guy Finds His Mrs. Right🏎️",
-      "c": "GoodShort 官方",
-      "market": "overseas",
-      "platform": "GoodShort",
-      "d": 1733,
-      "s": 83,
-      "g": [
-        "身份反转",
-        "冲突开场",
-        "YouTube"
-      ],
-      "h": "为了逃离强迫婚姻，她冲动地嫁给了一名被前男友抛弃的机械师。事实证明，他是一个秘密的赛车传奇人物和一个巨大的继承人！当他有毒的时候",
-      "hEn": "Fleeing a forced marriage, she impulsively wed a mechanic dumped by his ex. Turns out, he’s a secret racing legend and a massive heir! When his toxic",
-      "ten": "画面：主角当场撞破背叛，对方还以为她会继续忍。｜吸睛点：先把委屈压到最低，观众会马上等她反击。",
-      "story": "为了逃离强迫婚姻，她冲动地嫁给了一名被前男友抛弃的机械师。事实证明，他是一个秘密的赛车传奇人物和一个巨大的继承人！当他有毒的前任求他回来时，他紧紧握住她的手，再也没有回头",
-      "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
-      "m": [
-        [
-          "00:00",
-          "画面：主角当场撞破背叛，对方还以为她会继续忍。｜吸睛点：先把委屈压到最低，观众会马上等她反击。"
-        ],
-        [
-          "00:58",
-          "冲突升级，隐藏关系或真实目的被揭开。"
-        ],
-        [
-          "01:46",
-          "对立双方被迫正面交锋，情绪开始翻面。"
-        ],
-        [
-          "02:43",
-          "新线索出现，留下下一集悬念。"
-        ]
-      ],
-      "v": 44097,
-      "p": "2026-09-04T11:00:22+00:00",
-      "source": "youtube-atom",
-      "sourceUrl": "https://www.youtube.com/watch?v=fuM-slY--64",
-      "focus": false
-    },
-    {
-      "id": "pK2FuzFupl0",
-      "t": "✨限免✨ | ENGSUB【亦舞之城 Second Chance Romance】EP22-24 | 🩰芭蕾舞者归国，想和旧爱破镜重圆💔 | 钟汉良 / 秦岚 | 都市生活 | 优酷 YOUKU",
-      "c": "优酷微剧官方",
-      "market": "domestic",
-      "platform": "优酷",
-      "d": 0,
-      "s": 78,
-      "g": [
-        "亲情",
-        "冲突开场",
-        "YouTube"
-      ],
-      "h": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述",
-      "hEn": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述",
-      "ten": "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。",
-      "story": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述了芭蕾舞艺术家谭思婷退役归国，欲与当年被迫分开的恋人冯睿破镜重圆，但是过去的误会如同天堑一般隔断两人。如今的冯睿独自一个人带着孩子，生活如同深潭静水，谭思婷回来如同一颗石子搅乱了一切。而谭思婷身边也有一个默默爱了她十年的",
-      "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
-      "m": [
-        [
-          "00:00",
-          "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。"
-        ],
-        [
-          "00:58",
-          "冲突升级，隐藏关系或真实目的被揭开。"
-        ],
-        [
-          "01:46",
-          "对立双方被迫正面交锋，情绪开始翻面。"
-        ],
-        [
-          "02:43",
-          "新线索出现，留下下一集悬念。"
-        ]
-      ],
-      "v": 0,
-      "p": "2026-11-30T06:57:10+00:00",
-      "source": "youtube-atom",
-      "sourceUrl": "https://www.youtube.com/watch?v=pK2FuzFupl0",
-      "focus": true
-    },
-    {
       "id": "V-zysxG7Jdg",
       "t": "ENG SUB【盲心千金 Forever Love】合集版 Full Version Part 1 盲女千金纯欲撩，硬汉保镖贴身守护强制爱！（陈芳彤、代高政）",
       "c": "腾讯视频微短剧",
@@ -1087,7 +1045,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 1233772,
+      "v": 1234182,
       "p": "2023-10-11T10:30:12+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=V-zysxG7Jdg",
@@ -1171,7 +1129,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 668570,
+      "v": 668708,
       "p": "2023-10-12T10:30:03+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=5U09HqdBEIA",
@@ -1339,7 +1297,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 113491,
+      "v": 113569,
       "p": "2023-11-04T13:00:55+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=qqJUcG1fLv8",
@@ -1423,7 +1381,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 99266,
+      "v": 99434,
       "p": "2024-01-09T10:30:00+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=aL-Cm1V4uj8",
@@ -1549,7 +1507,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 81347,
+      "v": 81476,
       "p": "2023-10-31T10:00:31+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=PCmB1NeR1NI",
@@ -1766,6 +1724,48 @@
       "focus": false
     },
     {
+      "id": "pK2FuzFupl0",
+      "t": "✨限免✨ | ENGSUB【亦舞之城 Second Chance Romance】EP22-24 | 🩰芭蕾舞者归国，想和旧爱破镜重圆💔 | 钟汉良 / 秦岚 | 都市生活 | 优酷 YOUKU",
+      "c": "优酷微剧官方",
+      "market": "domestic",
+      "platform": "优酷",
+      "d": 0,
+      "s": 78,
+      "g": [
+        "亲情",
+        "冲突开场",
+        "YouTube"
+      ],
+      "h": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述",
+      "hEn": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述",
+      "ten": "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。",
+      "story": "Click the link to enjoy your favorite show on YOUKU International Website: Click to download YOUKU International APP: 【亦舞之城 Second Chance Romance】该剧讲述了芭蕾舞艺术家谭思婷退役归国，欲与当年被迫分开的恋人冯睿破镜重圆，但是过去的误会如同天堑一般隔断两人。如今的冯睿独自一个人带着孩子，生活如同深潭静水，谭思婷回来如同一颗石子搅乱了一切。而谭思婷身边也有一个默默爱了她十年的",
+      "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
+      "m": [
+        [
+          "00:00",
+          "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。"
+        ],
+        [
+          "00:58",
+          "冲突升级，隐藏关系或真实目的被揭开。"
+        ],
+        [
+          "01:46",
+          "对立双方被迫正面交锋，情绪开始翻面。"
+        ],
+        [
+          "02:43",
+          "新线索出现，留下下一集悬念。"
+        ]
+      ],
+      "v": 0,
+      "p": "2026-11-30T06:57:10+00:00",
+      "source": "youtube-atom",
+      "sourceUrl": "https://www.youtube.com/watch?v=pK2FuzFupl0",
+      "focus": false
+    },
+    {
       "id": "dxn6R5F-uMM",
       "t": "首播新劇🔥科研天才意外失憶淪為傻子，被全網嘲諷配不上豪門太子爺！前夫冒名頂替興風作浪，她恢復記憶霸氣護夫，眾人皆驚：被輕視的瘋傻嬌妻竟是頂級國士！《繁星落我懷》",
       "c": "阅文短剧官方",
@@ -1889,7 +1889,7 @@
       "p": "2026-08-24T11:00:17+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=tVcFxZY5fVk",
-      "focus": false
+      "focus": true
     },
     {
       "id": "_2QV0Y8Csm4",
@@ -1934,8 +1934,8 @@
       "focus": false
     },
     {
-      "id": "7kvnVrlZTBI",
-      "t": "《我家娘子，不對勁3,4》兩季連看🔥殿前鬥詩定風雲，仙宗橫刀奪走摯愛！他踏破皇城為天下改命，終於要與心愛之人大婚，此時悔恨前妻卻追來了？ ！",
+      "id": "Din8N5TYM1I",
+      "t": "【邵巍💕 何田田】她遭人謀害假死脫身化身小演員，昔日丈夫得知真相悔恨瘋魔開啟追妻！《假死歸來，宴總追妻瘋魔》",
       "c": "阅文短剧官方",
       "market": "domestic",
       "platform": "阅文短剧",
@@ -1946,15 +1946,15 @@
         "冲突开场",
         "YouTube"
       ],
-      "h": "《我家娘子，不對勁3,4》兩季連看🔥殿前鬥詩定風雲，仙宗橫刀奪走摯愛！他踏破皇城為天下改命，終於要與心愛之人大婚，此時悔恨前妻卻追來了？ ！",
-      "hEn": "《我家娘子，不對勁3,4》兩季連看🔥殿前鬥詩定風雲，仙宗橫刀奪走摯愛！他踏破皇城為天下改命，終於要與心愛之人大婚，此時悔恨前妻卻追來了？ ！",
-      "ten": "画面：主角先被当成弱者，下一秒直接亮出隐藏能力。｜吸睛点：外表和实力反差越大，打脸越快。",
-      "story": "所有人都看错了主角的身份。危机出现后，主角露出真正能力，并开始清算曾经羞辱自己的人。",
+      "h": "【邵巍💕 何田田】她遭人謀害假死脫身化身小演員，昔日丈夫得知真相悔恨瘋魔開啟追妻！《假死歸來，宴總追妻瘋魔》",
+      "hEn": "【邵巍💕 何田田】她遭人謀害假死脫身化身小演員，昔日丈夫得知真相悔恨瘋魔開啟追妻！《假死歸來，宴總追妻瘋魔》",
+      "ten": "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。",
+      "story": "两个人因为约定或试探被迫靠近，表面上都不肯先认真。随着相处升级，关系中的秘密和真实感情开始暴露。",
       "u": "先验证前 180 秒的身份、羞辱或反击节点，再决定是否拆成买量素材。",
       "m": [
         [
           "00:00",
-          "画面：主角先被当成弱者，下一秒直接亮出隐藏能力。｜吸睛点：外表和实力反差越大，打脸越快。"
+          "画面：两人先定下不能动心的规则，下一秒却发生越界接触。｜吸睛点：嘴硬和行动形成反差，观众会等谁先失守。"
         ],
         [
           "00:58",
@@ -1969,10 +1969,10 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 110186,
-      "p": "2026-11-15T11:00:34+00:00",
+      "v": 152494,
+      "p": "2026-11-29T12:00:38+00:00",
       "source": "youtube-atom",
-      "sourceUrl": "https://www.youtube.com/watch?v=7kvnVrlZTBI",
+      "sourceUrl": "https://www.youtube.com/watch?v=Din8N5TYM1I",
       "focus": false
     },
     {
@@ -2011,7 +2011,7 @@
           "新线索出现，留下下一集悬念。"
         ]
       ],
-      "v": 96183,
+      "v": 123571,
       "p": "2026-11-23T12:00:00+00:00",
       "source": "youtube-atom",
       "sourceUrl": "https://www.youtube.com/watch?v=512fo1pk4II",
